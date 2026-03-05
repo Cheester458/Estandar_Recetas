@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "info": {
+    "channel": "stable",
+    "version": "3.19.0",
+    "dartSdkVersion": "3.3.0",
+    "devToolsVersion": "2.31.1"
+  }
+}
+
