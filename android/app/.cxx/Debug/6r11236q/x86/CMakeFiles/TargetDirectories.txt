@@ -1,0 +1,2 @@
+D:/RECETAS/Recetas/android/app/.cxx/Debug/6r11236q/x86/CMakeFiles/edit_cache.dir
+D:/RECETAS/Recetas/android/app/.cxx/Debug/6r11236q/x86/CMakeFiles/rebuild_cache.dir
